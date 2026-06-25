@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas funcionen de manera estable y segura porque muchas personas dependen de ellas para realizar diferentes actividades.
+Un servidor estable garantiza que la información esté disponible cuando los usuarios la necesiten.
+Además, la seguridad protege los datos frente a accesos no autorizados y posibles ataques.
+El monitoreo constante permite detectar errores antes de que afecten a los usuarios.
+Los registros o logs ayudan a encontrar y solucionar problemas rápidamente. 
+Un buen funcionamiento del servidor mejora la experiencia de los usuarios y genera confianza en la plataforma. 
+También permite que los servicios estén disponibles la mayor parte del tiempo. 
+Por estas razones, la estabilidad y la seguridad son aspectos fundamentales en cualquier sistema tecnológico.
